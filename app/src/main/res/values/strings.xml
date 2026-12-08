@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Recomp</string>
+    <string name="widget_name">Recomp today</string>
+    <string name="widget_desc">Today\'s to-do with daily and overall progress</string>
+</resources>
