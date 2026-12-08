@@ -5,7 +5,7 @@ buildscript {
     }
     dependencies {
         // Android Gradle Plugin comes from Google's Maven; skipped when only the plan engine is built (CORE_ONLY=1).
-        if (System.getenv("CORE_ONLY") == null) classpath("com.android.tools.build:gradle:8.7.3")
+        if (System.getenv("CORE_ONLY") == null) classpath("com.android.tools.build:gradle:8.11.1")
     }
 }
 
